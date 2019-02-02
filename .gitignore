@@ -5,3 +5,5 @@ repository
 .vagrant
 keyrings
 /tmp
+config.bat
+node_modules
